@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chat List UI</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>Chats <button class="new" id="new" title="Start new chat">+</button></h1>
+      <div class="search"><input id="q" placeholder="Search chats" autocomplete="off" /></div>
+    </header>
+    <div class="tabs" id="tabs">
+      <button class="on" data-f="all">All</button>
+      <button data-f="unread">Unread</button>
+      <button data-f="groups">Groups</button>
+    </div>
+    <div class="list" id="list"></div>
+    <div class="empty" id="empty">No chats found.</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
